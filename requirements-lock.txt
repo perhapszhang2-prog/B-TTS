@@ -1,0 +1,16 @@
+# B-TTS V5 依赖锁（Python 3.13 / Windows x64）
+#
+# torch / torchaudio 不写在这里：安装脚本会按显卡驱动选择 CUDA 版或 CPU 版，
+# 单独从 PyTorch 官方索引装，避免被 PyPI 的 CPU 版覆盖。
+# qwen-tts 自身钉死了 transformers / accelerate 的版本，这里保持一致。
+qwen-tts==0.1.1
+transformers==4.57.3
+accelerate==1.12.0
+soundfile==0.14.0
+pyJianYingDraft==0.3.1
+librosa==1.0.1
+onnxruntime==1.32.0
+einops==0.8.2
+gradio==6.17.3
+numpy==2.5.4
+sox
