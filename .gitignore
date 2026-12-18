@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 运行时生成 / 本地配置（含本机绝对路径）
+settings.json
+app.log
+launcher.log
+error.log
+install_deps.bat
+download_model.bat
+
+# 构建产物
+build/
+dist/
+_build/
+*.spec
+*.exe
+
+# 便携版目录 / 模型权重 / 虚拟环境
+runtime/
+models/
+.venv/
+venv/
+
+# 生成的音频
+*.wav
+
+# 临时文件
+*.tmp
+*.part
