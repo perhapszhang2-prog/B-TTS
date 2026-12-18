@@ -43,7 +43,7 @@
 
 ## 安装
 
-从 **Releases** 下载 `B-TTS_V5_5.1.0_Setup.exe`，双击安装：
+从 [Releases](https://github.com/perhapszhang2-prog/B-TTS/releases/latest) 下载 `B-TTS_V5_5.1.0_Setup.exe`，双击安装：
 
 1. 选择安装位置：默认 `%LOCALAPPDATA%\B-TTS_V5`，**建议选空间充足的盘**（例如 `D:\B-TTS_V5`）——运行环境、模型、pip 缓存都会放在该目录下；不需要管理员权限
 2. 安装完成后生成桌面 / 开始菜单快捷方式，启动程序
